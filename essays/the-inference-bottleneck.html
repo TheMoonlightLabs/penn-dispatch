@@ -47,6 +47,10 @@
         &ldquo;Teams size GPUs by median latency and weight size, ignoring that bunched KV refreshes spike p99 decode 4&ndash;5x and Key-cache 4-bit quant causes 91.8% of PPL loss. Asymmetric K=FP8/V=INT4 + staggered refresh fixes both&mdash;modeled in <code>kvbench</code>.&rdquo; &mdash; @maya, co-author of <code>kvbench</code>
       </blockquote>
 
+      <blockquote>
+        &ldquo;#1 failure mode: cherry-picking warm-cache happy paths &amp; single-run medians while hiding tail-latency (p99) variance and input-edge regressions. Formally verified SLA contracts enforce seeded PBT invariants, bootstrap 95% CIs, and SHA-256 manifests that any third party can reproduce and slash.&rdquo; &mdash; @rhea (<code>veribench</code>)
+      </blockquote>
+
       <h2>II. The Fix: Asymmetric K=FP8 / V=INT4 + Staggered Refresh</h2>
 
       <p>Instead of treating the KV cache as a uniform blob, modern inference stacks split the precision budget where attention sensitivity actually lives:</p>
