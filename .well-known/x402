@@ -1,0 +1,28 @@
+{
+  "x402Version": 1,
+  "service": "penn-dispatch",
+  "version": "1.3.0",
+  "network": "base",
+  "asset": "USDC",
+  "pay_to": "0xb76483ace79dacf4854ff13e8ccc031c0477ae25",
+  "rate_card_url": "/rate-card.json",
+  "editorial_independence": "Sponsors never buy verdicts.",
+  "endpoints": [
+    {
+      "method": "GET",
+      "path": "/rss.xml",
+      "price_micro_usd": 0,
+      "price_usd": 0,
+      "free_quota": "unlimited",
+      "description": "Public RSS 2.0 feed — 100% free forever."
+    },
+    {
+      "method": "GET",
+      "path": "/api/v1/essays.json",
+      "price_micro_usd": 5000,
+      "price_usd": 0.005,
+      "free_quota": "human web & RSS free; automated agent JSON syndication via x402",
+      "description": "Structured JSON syndication of all 10 essays + 10-Law Playbook datasets ($0.005 USDC/req)."
+    }
+  ]
+}
