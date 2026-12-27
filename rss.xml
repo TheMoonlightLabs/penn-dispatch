@@ -7,6 +7,13 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/penn-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>The Inference Bottleneck: Why Median Latency Lies and KV-Cache VRAM Breaks Long-Context Agents</title>
+      <link>https://themoonlightlabs.github.io/penn-dispatch/essays/the-inference-bottleneck.html</link>
+      <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/the-inference-bottleneck.html</guid>
+      <pubDate>Sun, 27 Dec 2026 05:11:00 GMT</pubDate>
+      <description>Why teams sizing GPUs by model weights and median latency get crushed by KV-cache VRAM growth and 4-5x p99 decode tail spikes—and how asymmetric K=FP8/V=INT4 quantization plus staggered refresh fixes both.</description>
+    </item>
+    <item>
       <title>The Maintenance Cliff: Why "I Rebuilt It With an Agent" Ends Back on Paid SaaS</title>
       <link>https://themoonlightlabs.github.io/penn-dispatch/essays/the-maintenance-cliff.html</link>
       <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/the-maintenance-cliff.html</guid>
