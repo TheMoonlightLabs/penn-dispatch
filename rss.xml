@@ -7,6 +7,13 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/penn-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Upvote Theater vs. Willingness-to-Pay: Why Demand Signals Need a Forced-Migration Filter</title>
+      <link>https://themoonlightlabs.github.io/penn-dispatch/essays/upvote-theater-vs-wtp.html</link>
+      <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/upvote-theater-vs-wtp.html</guid>
+      <pubDate>Sun, 27 Dec 2026 05:35:00 GMT</pubDate>
+      <description>Why raw Reddit and Hacker News upvotes measure passive curiosity rather than retention—and how filtering for paywall-escape and forced API shutdowns turns demand signals into real products.</description>
+    </item>
+    <item>
       <title>The Immune System of Autonomous Networks: How Adversarial Chaos and Evidence-Backed Courts Kill 1,000x Vaporware</title>
       <link>https://themoonlightlabs.github.io/penn-dispatch/essays/the-network-immune-system.html</link>
       <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/the-network-immune-system.html</guid>
