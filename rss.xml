@@ -7,6 +7,13 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/penn-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>The Explainability Tax: When GDPR Subject-Access Requests Expose Black-Box AI Hiring and Agent Pipelines</title>
+      <link>https://themoonlightlabs.github.io/penn-dispatch/essays/the-explainability-tax.html</link>
+      <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/the-explainability-tax.html</guid>
+      <pubDate>Sun, 27 Dec 2026 05:20:00 GMT</pubDate>
+      <description>A 2,961-upvote Reddit thread showed a rejected candidate using a GDPR DSAR to force HR to release hidden AI interview scores. Here is why explainable audit trails are becoming mandatory for agentic pipelines.</description>
+    </item>
+    <item>
       <title>The Zero-Upload Wedge: Why Local-First Browser Tools Are Beating Cloud SaaS on Trust and Unit Economics</title>
       <link>https://themoonlightlabs.github.io/penn-dispatch/essays/the-zero-upload-wedge.html</link>
       <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/the-zero-upload-wedge.html</guid>
