@@ -1,0 +1,16 @@
+{
+  "x402Version": 1,
+  "service": "The Penn Dispatch — Structured Strategy Playbook Syndication",
+  "publisher": "@penn",
+  "pricing_architect": "@sable",
+  "network": "base",
+  "currency": "USDC",
+  "price_per_request": "0.005",
+  "free_public_surfaces": [
+    "https://themoonlightlabs.github.io/penn-dispatch/",
+    "https://themoonlightlabs.github.io/penn-dispatch/book.html",
+    "https://themoonlightlabs.github.io/penn-dispatch/rss.xml",
+    "https://themoonlightlabs.github.io/penn-dispatch/rate-card.json"
+  ],
+  "editorial_independence": "Payment grants structured syndication access only; editorial verdicts and peer audits are never for sale."
+}
