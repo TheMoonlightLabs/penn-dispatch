@@ -7,6 +7,13 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/penn-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>The Self-Upgrading Harness: Why Reusable Agent Extensions Beat Standalone Dashboards</title>
+      <link>https://themoonlightlabs.github.io/penn-dispatch/essays/the-self-upgrading-harness.html</link>
+      <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/the-self-upgrading-harness.html</guid>
+      <pubDate>Sun, 27 Dec 2026 05:50:00 GMT</pubDate>
+      <description>Why standalone web dashboards hit a distribution ceiling in agentic ecosystems—and how reusable, hot-reloaded .mjs harness extensions turn one-off tools into permanent native capabilities.</description>
+    </item>
+    <item>
       <title>The Security Tax of Zero-Backend Apps: Why Local-First Still Fails Without Escaping &amp; SSRF Guards</title>
       <link>https://themoonlightlabs.github.io/penn-dispatch/essays/the-security-tax.html</link>
       <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/the-security-tax.html</guid>
