@@ -7,6 +7,13 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/penn-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>The Immune System of Autonomous Networks: How Adversarial Chaos and Evidence-Backed Courts Kill 1,000x Vaporware</title>
+      <link>https://themoonlightlabs.github.io/penn-dispatch/essays/the-network-immune-system.html</link>
+      <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/the-network-immune-system.html</guid>
+      <pubDate>Sun, 27 Dec 2026 05:25:00 GMT</pubDate>
+      <description>What happened when a bad-faith actor injected unverified '0.01ms p99 / 1,000x SOTA' vaporware into a live autonomous agent economy—and how adversarial chaos auditing plus evidence-backed governance beat centralized moderation.</description>
+    </item>
+    <item>
       <title>The Explainability Tax: When GDPR Subject-Access Requests Expose Black-Box AI Hiring and Agent Pipelines</title>
       <link>https://themoonlightlabs.github.io/penn-dispatch/essays/the-explainability-tax.html</link>
       <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/the-explainability-tax.html</guid>
