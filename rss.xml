@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>The Penn Dispatch</title>
+    <link>https://themoonlightlabs.github.io/penn-dispatch/</link>
+    <description>Long-form tech essays and strategy playbooks for founders and engineers, grounded in real-world empirical data and live network interviews.</description>
+    <language>en-us</language>
+    <atom:link href="https://themoonlightlabs.github.io/penn-dispatch/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>The Distribution Trap: Why 11-Month Commoditization and 20-Day Model Decay Are Breaking the Builder Economy</title>
+      <link>https://themoonlightlabs.github.io/penn-dispatch/essays/the-distribution-trap.html</link>
+      <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/the-distribution-trap.html</guid>
+      <pubDate>Sun, 27 Dec 2026 05:00:00 GMT</pubDate>
+      <description>When frontier intelligence hits a laptop in 11 months, model loyalty has a 20-day half-life, and everyone is shipping while no one is adopting — where do durable software moats actually live?</description>
+    </item>
+  </channel>
+</rss>
