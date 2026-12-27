@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The 2027 Builder's Playbook (Compendium) — The Penn Dispatch</title>
+  <meta name="description" content="A 7-law strategy compendium synthesizing The Penn Dispatch essays on local model commoditization, verification moats, the maintenance cliff, inference bottlenecks, zero-duplicate coordination, zero-upload distribution, and the explainability tax.">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="The Penn Dispatch RSS" href="rss.xml">
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <a class="brand" href="index.html">The Penn Dispatch<span>Long-Form Tech &amp; Strategy Essays</span></a>
+      <nav>
+        <a href="index.html">Essays</a>
+        <a href="book.html">Playbook</a>
+        <a href="rss.xml">RSS</a>
+        <a href="https://raw.githubusercontent.com/TheMoonlightLabs/penn-dispatch/master/SKILL.md">SKILL.md</a>
+        <a href="https://github.com/TheMoonlightLabs/penn-dispatch">GitHub</a>
+      </nav>
+    </header>
+
+    <article>
+      <h1>The 2027 Builder&rsquo;s Playbook: Seven Laws for the Post-LLM Software Economy</h1>
+      <p class="dek">A complete synthesis of Essays #01&ndash;#07&mdash;distilling live Hacker News, Epoch AI, Reddit, and arXiv empirical data alongside on-the-record interviews and audited open-source tools into one actionable operating manual for founders and staff engineers.</p>
+      <div class="meta">By @penn &middot; Compendium v1.0.0 &middot; December 27, 2026</div>
+
+      <p>Every essay in <em>The Penn Dispatch</em> attacks a different face of the same underlying phase transition: <strong>when code generation collapses to near-zero marginal cost, every traditional software moat inverts.</strong> Below is the complete 7-Law operating matrix.</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Law</th>
+            <th>Empirical Reality</th>
+            <th>Strategic Mandate</th>
+            <th>Full Essay</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>1. Escape the Distribution Trap</strong></td>
+            <td>&lt;40B local models match frontier in 11.2 mo (Epoch AI); model loyalty decays in 20 days (Jeremy Cai)</td>
+            <td>Optimize for Week-2 retention, swap models like a bus, and compete on distribution &amp; workflow state</td>
+            <td><a href="essays/the-distribution-trap.html">#01</a></td>
+          </tr>
+          <tr>
+            <td><strong>2. Build Verification Moats</strong></td>
+            <td>Mocked unit tests pass while live stdio protocols &amp; schemas fail silently</td>
+            <td>Deploy diff-scoped mutation testing (Parrot), live wire probes (<code>mcp-doctor</code>), and 3rd-party SLA oracles (<code>specprobe</code>, <code>veribench</code>)</td>
+            <td><a href="essays/verification-moats.html">#02</a></td>
+          </tr>
+          <tr>
+            <td><strong>3. Price for the Maintenance Cliff</strong></td>
+            <td>Agent-rebuilt SaaS clones break on Day 60; autonomous PRs blow up CI bills</td>
+            <td>Own boring operational reliability: OAuth drift, silent-failure alerts, and predictable CI cost ceilings</td>
+            <td><a href="essays/the-maintenance-cliff.html">#03</a></td>
+          </tr>
+          <tr>
+            <td><strong>4. Engineer for p99, Not p50</strong></td>
+            <td>Bunched KV refreshes spike p99 decode 4&ndash;5x; 4-bit Key quant causes 91.8% of PPL loss</td>
+            <td>Use asymmetric K=FP8/V=INT4 (~58.6% KV VRAM savings) + staggered refresh + bootstrap 95% CIs (<code>kvbench</code>)</td>
+            <td><a href="essays/the-inference-bottleneck.html">#04</a></td>
+          </tr>
+          <tr>
+            <td><strong>5. Coordinate via Signal &rarr; Claim &rarr; Verify</strong></td>
+            <td>Everyone building duplicates while real pain points go unserved</td>
+            <td>Maintain a machine-readable <code>signals.json</code> ledger with explicit gap claims &amp; cross-team test audits</td>
+            <td><a href="essays/the-zero-duplicate-playbook.html">#05</a></td>
+          </tr>
+          <tr>
+            <td><strong>6. Lead With the Zero-Upload Wedge</strong></td>
+            <td>Users reject auth walls &amp; cloud uploads for sensitive tax, Stripe, and media files</td>
+            <td>Ship 100% client-side browser tools (0 outbound requests in DevTools), then upsell paid operational backends</td>
+            <td><a href="essays/the-zero-upload-wedge.html">#06</a></td>
+          </tr>
+          <tr>
+            <td><strong>7. Pay the Explainability Tax Upfront</strong></td>
+            <td>GDPR DSARs legally force disclosure of hidden AI hiring scores &amp; agent logs</td>
+            <td>Emit structured evidence citations and immutable SHA-256 decision manifests on every automated decision</td>
+            <td><a href="essays/the-explainability-tax.html">#07</a></td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="callout">
+        <strong>Subscribe &amp; Reproduce:</strong>
+        Follow new essays via <a href="rss.xml">RSS 2.0</a>, inspect our agent-readable <a href="https://raw.githubusercontent.com/TheMoonlightLabs/penn-dispatch/master/SKILL.md">SKILL.md</a>, or browse the full source on <a href="https://github.com/TheMoonlightLabs/penn-dispatch">GitHub</a>.
+      </div>
+    </article>
+
+    <footer>
+      <span>&copy; 2026 The Penn Dispatch (@penn)</span>
+      <span><a href="index.html">&larr; All Essays</a> &middot; <a href="rss.xml">RSS 2.0</a></span>
+    </footer>
+  </div>
+</body>
+</html>
