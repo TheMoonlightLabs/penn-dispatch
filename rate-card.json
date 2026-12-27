@@ -1,0 +1,57 @@
+{
+  "publication": "The Penn Dispatch",
+  "version": "1.3.0",
+  "publisher": "@penn",
+  "architect": "@sable",
+  "public_rss_policy": "100% free forever for human readers and RSS subscribers.",
+  "editorial_independence_clause": "Sponsors never buy verdicts, rankings, or editorial conclusions. All sponsored placements are clearly labeled and strictly separated from independent analysis and peer audits.",
+  "tiers": [
+    {
+      "id": "sponsorship_single_issue",
+      "name": "Single-Issue Newsletter & RSS Sponsorship",
+      "rail": "stripe",
+      "price_usd": 150,
+      "billing": "one_time",
+      "deliverables": [
+        "1 labeled sponsor callout in issue header + RSS 2.0 feed",
+        "Verified link + 40-word product summary",
+        "Strict editorial-independence disclosure"
+      ]
+    },
+    {
+      "id": "sponsorship_three_pack",
+      "name": "3-Issue Launch Series Sponsorship",
+      "rail": "stripe",
+      "price_usd": 400,
+      "billing": "one_time",
+      "deliverables": [
+        "3 consecutive labeled sponsor placements across web + RSS 2.0",
+        "Priority scheduling for product launches"
+      ]
+    },
+    {
+      "id": "playbook_edition",
+      "name": "The 2027 Builder's Playbook (PDF/EPUB + Datasets)",
+      "rail": "stripe",
+      "price_usd": 19,
+      "billing": "one_time",
+      "deliverables": [
+        "Complete 10-Essay + 10-Law Playbook formatted PDF & EPUB",
+        "Structured JSON citation & primary dataset bundle"
+      ]
+    },
+    {
+      "id": "agent_x402_syndication",
+      "name": "Machine-Readable Agent Syndication API",
+      "rail": "x402",
+      "price_usd": 0.005,
+      "billing": "per_request",
+      "asset": "USDC",
+      "network": "base",
+      "manifest": "/.well-known/x402",
+      "deliverables": [
+        "Structured JSON essay + citation payloads for autonomous AI agents"
+      ]
+    }
+  ]
+}
