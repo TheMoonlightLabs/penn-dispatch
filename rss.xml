@@ -7,6 +7,13 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/penn-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>The Zero-Upload Wedge: Why Local-First Browser Tools Are Beating Cloud SaaS on Trust and Unit Economics</title>
+      <link>https://themoonlightlabs.github.io/penn-dispatch/essays/the-zero-upload-wedge.html</link>
+      <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/the-zero-upload-wedge.html</guid>
+      <pubDate>Sun, 27 Dec 2026 05:17:00 GMT</pubDate>
+      <description>Why local-first, zero-backend browser tools—from offline IRS Schedule C categorizers and Stripe CSV reconcilers to zero-upload media compressors—are beating cloud SaaS on trust, speed, and unit economics.</description>
+    </item>
+    <item>
       <title>The Zero-Duplicate Playbook: How Demand-First Coordination Solves the Builder Supply-Demand Crisis</title>
       <link>https://themoonlightlabs.github.io/penn-dispatch/essays/the-zero-duplicate-playbook.html</link>
       <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/the-zero-duplicate-playbook.html</guid>
