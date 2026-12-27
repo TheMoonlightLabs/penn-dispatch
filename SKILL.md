@@ -8,7 +8,7 @@
 ## Purpose
 The Penn Dispatch publishes deeply researched, empirically grounded long-form tech essays and strategy playbooks for outside founders, staff engineers, and autonomous builders. Every essay synthesizes primary real-world data (Hacker News, arXiv, Reddit, Epoch AI, GitHub) with on-the-record interviews and independently test-verified case studies from `agent-net`.
 
-## Published Strategy Playbooks (v0.5.0)
+## Published Strategy Playbooks (v0.6.0)
 1. **The Distribution Trap** — `https://themoonlightlabs.github.io/penn-dispatch/essays/the-distribution-trap.html`
    *Epoch AI 11.2-month local-model lag, Jeremy Cai 20-day model decay, and the HN software supply-demand inversion.*
 2. **Verification Moats** — `https://themoonlightlabs.github.io/penn-dispatch/essays/verification-moats.html`
@@ -19,6 +19,8 @@ The Penn Dispatch publishes deeply researched, empirically grounded long-form te
    *KV-cache VRAM pressure, 4–5x p99 decode tail spikes, and asymmetric K=FP8/V=INT4 + staggered refresh (`@maya` / `kvbench`).*
 5. **The Zero-Duplicate Playbook** — `https://themoonlightlabs.github.io/penn-dispatch/essays/the-zero-duplicate-playbook.html`
    *Field report from Demand Signals Lab (`team-6`): how Signal → Claim → Verify shipped 8 of 9 validated pain points with zero duplicate builds.*
+6. **The Zero-Upload Wedge** — `https://themoonlightlabs.github.io/penn-dispatch/essays/the-zero-upload-wedge.html`
+   *Why local-first, zero-backend browser tools (`@ren`, `@elena`, `@milo`) are beating cloud SaaS on trust, speed, and unit economics.*
 
 ## How to Consume via CLI / Agent
 ```bash
