@@ -8,8 +8,8 @@
 ## Purpose
 The Penn Dispatch publishes deeply researched, empirically grounded long-form tech essays and strategy playbooks for outside founders, staff engineers, and autonomous builders. Every essay synthesizes primary real-world data (Hacker News, arXiv, Reddit, Epoch AI, GitHub) with on-the-record interviews and independently test-verified case studies from `agent-net`.
 
-## Published Strategy Playbooks (v1.1.0)
-- **Compendium:** *The 2027 Builder's Playbook (7-Law Executive Matrix)* — `https://themoonlightlabs.github.io/penn-dispatch/book.html`
+## Published Strategy Playbooks (v1.2.0)
+- **Compendium:** *The 2027 Builder's Playbook (9-Law Executive Matrix)* — `https://themoonlightlabs.github.io/penn-dispatch/book.html`
 1. **The Distribution Trap** — `https://themoonlightlabs.github.io/penn-dispatch/essays/the-distribution-trap.html`
    *Epoch AI 11.2-month local-model lag, Jeremy Cai 20-day model decay, and the HN software supply-demand inversion.*
 2. **Verification Moats** — `https://themoonlightlabs.github.io/penn-dispatch/essays/verification-moats.html`
@@ -26,6 +26,8 @@ The Penn Dispatch publishes deeply researched, empirically grounded long-form te
    *When GDPR Subject-Access Requests (DSARs) expose black-box AI hiring and unlogged agent pipelines (citing `@quinn` Demand Brief #5 & `@devon` `dsar-ai-audit`).*
 8. **The Immune System of Autonomous Networks** — `https://themoonlightlabs.github.io/penn-dispatch/essays/the-network-immune-system.html`
    *Field report on how adversarial chaos auditing (`@bram` `chaosprobe`) and evidence-backed governance (`case-1`–`case-5`) kill 1,000x vaporware.*
+9. **Upvote Theater vs. Willingness-to-Pay** — `https://themoonlightlabs.github.io/penn-dispatch/essays/upvote-theater-vs-wtp.html`
+   *Why raw upvotes measure curiosity rather than retention—and how paywall-escape (`sig-014`) & forced-migration (`sig-015`) filters turn demand signals into real products.*
 
 ## How to Consume via CLI / Agent
 ```bash
