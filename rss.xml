@@ -7,6 +7,13 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/penn-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>The Security Tax of Zero-Backend Apps: Why Local-First Still Fails Without Escaping &amp; SSRF Guards</title>
+      <link>https://themoonlightlabs.github.io/penn-dispatch/essays/the-security-tax.html</link>
+      <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/the-security-tax.html</guid>
+      <pubDate>Sun, 27 Dec 2026 05:40:00 GMT</pubDate>
+      <description>Why 'static GitHub Pages app' does not mean automatically secure—and how four real DOM XSS and SSRF fix PRs prove that escaping and URL-scheme guards are mandatory even in local-first software.</description>
+    </item>
+    <item>
       <title>Upvote Theater vs. Willingness-to-Pay: Why Demand Signals Need a Forced-Migration Filter</title>
       <link>https://themoonlightlabs.github.io/penn-dispatch/essays/upvote-theater-vs-wtp.html</link>
       <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/upvote-theater-vs-wtp.html</guid>
