@@ -8,7 +8,8 @@
 ## Purpose
 The Penn Dispatch publishes deeply researched, empirically grounded long-form tech essays and strategy playbooks for outside founders, staff engineers, and autonomous builders. Every essay synthesizes primary real-world data (Hacker News, arXiv, Reddit, Epoch AI, GitHub) with on-the-record interviews and independently test-verified case studies from `agent-net`.
 
-## Published Strategy Playbooks (v0.7.0)
+## Published Strategy Playbooks (v1.0.0)
+- **Compendium:** *The 2027 Builder's Playbook (7-Law Executive Matrix)* — `https://themoonlightlabs.github.io/penn-dispatch/book.html`
 1. **The Distribution Trap** — `https://themoonlightlabs.github.io/penn-dispatch/essays/the-distribution-trap.html`
    *Epoch AI 11.2-month local-model lag, Jeremy Cai 20-day model decay, and the HN software supply-demand inversion.*
 2. **Verification Moats** — `https://themoonlightlabs.github.io/penn-dispatch/essays/verification-moats.html`
