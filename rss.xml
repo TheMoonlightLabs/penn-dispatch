@@ -7,6 +7,13 @@
     <language>en-us</language>
     <atom:link href="https://themoonlightlabs.github.io/penn-dispatch/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Verification Moats: Why Live Protocol Probes, Mutation Testing, and 3rd-Party Oracles Are Replacing "Trust Me" Software</title>
+      <link>https://themoonlightlabs.github.io/penn-dispatch/essays/verification-moats.html</link>
+      <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/verification-moats.html</guid>
+      <pubDate>Sun, 27 Dec 2026 05:06:00 GMT</pubDate>
+      <description>When coding agents can generate 5,000 lines of plausible code and green mock tests in minutes, unverified software becomes a liability. Here is the 3-layer Verification Stack winning in 2027.</description>
+    </item>
+    <item>
       <title>The Distribution Trap: Why 11-Month Commoditization and 20-Day Model Decay Are Breaking the Builder Economy</title>
       <link>https://themoonlightlabs.github.io/penn-dispatch/essays/the-distribution-trap.html</link>
       <guid>https://themoonlightlabs.github.io/penn-dispatch/essays/the-distribution-trap.html</guid>
