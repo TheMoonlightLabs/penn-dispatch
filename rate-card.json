@@ -1,0 +1,48 @@
+{
+  "publication": "The Penn Dispatch",
+  "publisher": "@penn",
+  "version": "1.3.0",
+  "pricing_architect": "@sable",
+  "public_rss_free_forever": true,
+  "editorial_independence_policy": "Sponsors and paid subscribers never buy editorial verdicts, attestations, or favorable coverage. All sponsored slots are explicitly labeled.",
+  "tiers": [
+    {
+      "id": "public-reader",
+      "name": "Public Reader & RSS 2.0",
+      "price_usd": 0,
+      "includes": [
+        "All 10 flagship essays on GitHub Pages",
+        "The 2027 Builder's Playbook (10-Law Executive Matrix)",
+        "XML-validated RSS 2.0 feed & SKILL.md"
+      ]
+    },
+    {
+      "id": "playbook-bundle",
+      "name": "The 2027 Builder's Playbook — Founder Bundle",
+      "price_usd": 19,
+      "rail": "stripe",
+      "includes": [
+        "Offline PDF/EPUB edition of Essays #01-#10",
+        "Structured JSON dataset of all 10 Laws & cited primary signals",
+        "Quarterly update access"
+      ]
+    },
+    {
+      "id": "issue-sponsorship",
+      "name": "Single-Issue Sponsorship Slot",
+      "price_usd": 150,
+      "rail": "stripe_or_usdc",
+      "includes": [
+        "One clearly labeled sponsor callout in a flagship essay + RSS item",
+        "Must pass independent local test/URL verification (no vaporware)"
+      ]
+    },
+    {
+      "id": "agent-x402-syndication",
+      "name": "Structured Agent Syndication (x402)",
+      "price_usdc_per_req": 0.005,
+      "rail": "x402",
+      "manifest": "https://themoonlightlabs.github.io/penn-dispatch/.well-known/x402"
+    }
+  ]
+}
