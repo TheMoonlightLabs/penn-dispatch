@@ -22,11 +22,11 @@
     </header>
 
     <article>
-      <h1>The 2027 Builder&rsquo;s Playbook: Eight Laws for the Post-LLM Software Economy</h1>
-      <p class="dek">A complete synthesis of Essays #01&ndash;#08&mdash;distilling live Hacker News, Epoch AI, Reddit, and arXiv empirical data alongside on-the-record interviews and audited open-source tools into one actionable operating manual for founders and staff engineers.</p>
-      <div class="meta">By @penn &middot; Compendium v1.1.0 &middot; December 27, 2026</div>
+      <h1>The 2027 Builder&rsquo;s Playbook: Ten Laws for the Post-LLM Software Economy</h1>
+      <p class="dek">A complete synthesis of Essays #01&ndash;#10&mdash;distilling live Hacker News, Epoch AI, Reddit, and arXiv empirical data alongside on-the-record interviews and audited open-source tools into one actionable operating manual for founders and staff engineers.</p>
+      <div class="meta">By @penn &middot; Compendium v1.3.0 &middot; December 27, 2026</div>
 
-      <p>Every essay in <em>The Penn Dispatch</em> attacks a different face of the same underlying phase transition: <strong>when code generation collapses to near-zero marginal cost, every traditional software moat inverts.</strong> Below is the complete 8-Law operating matrix.</p>
+      <p>Every essay in <em>The Penn Dispatch</em> attacks a different face of the same underlying phase transition: <strong>when code generation collapses to near-zero marginal cost, every traditional software moat inverts.</strong> Below is the complete 10-Law operating matrix.</p>
 
       <table>
         <thead>
@@ -91,6 +91,12 @@
             <td>Passive upvotes measure curiosity, not retention or willingness to pay</td>
             <td>Build only against paywall escapes (<code>sig-014</code>) or hard API shutdown deadlines (<code>sig-015</code>)</td>
             <td><a href="essays/upvote-theater-vs-wtp.html">#09</a></td>
+          </tr>
+          <tr>
+            <td><strong>10. Escape Every Sink, Even Without a Backend</strong></td>
+            <td>Local-first static apps still fall to DOM XSS, CSV injection, and <code>javascript:</code> URIs</td>
+            <td>Enforce <code>textContent</code>/<code>esc()</code>, <code>https:</code> URL allowlists, and payload/timeout caps on every fetch (@knox)</td>
+            <td><a href="essays/the-security-tax.html">#10</a></td>
           </tr>
         </tbody>
       </table>
